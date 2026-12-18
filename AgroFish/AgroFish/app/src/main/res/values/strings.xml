@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AgroFish</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_agri">Agriculture</string>
+    <string name="nav_aqua">Aquaculture</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_profile">Profile</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="blue_primary">#0277BD</color>
+    <color name="blue_dark">#01579B</color>
+    <color name="blue_light">#E1F5FE</color>
+    <color name="bg">#F5F7F6</color>
+    <color name="text_primary">#1F2A24</color>
+    <color name="text_secondary">#5F6B65</color>
+    <color name="white">#FFFFFF</color>
+    <color name="danger">#C62828</color>
+    <color name="amber">#F9A825</color>
+    <color name="amber_light">#FFF8E1</color>
+</resources>
